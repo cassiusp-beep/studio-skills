@@ -1,6 +1,6 @@
 # studio-skills
 
-<p align="center"><img src="assets/approach_tap_collect.gif" width="320" alt="SEEDS: walk up, tap a phone on the centre hex, cell 39 lights, its drawer slides out with a seed tile"><br><sub>Approach, tap, collect: cell 39 opens with a tile of native wildflower seeds.</sub></p>
+<p align="center"><img src="assets/approach_tap_collect.gif" width="744" alt="Three looping views of SEEDS side by side: the icon wave that draws you in, a phone tapping the centre hex, and cell 39's drawer sliding out with a seed tile"><br><sub><b>Approach</b> · <b>Tap</b> · <b>Collect</b></sub></p>
 
 Claude Code skills learned while designing **SEEDS**, a high-fidelity design proposal from the *Design for Nature* studio at UC Berkeley (Dec 2026): a seed vending machine meant to speed up how we put nature first. You tap your phone on a mirrored hex dish, a cell slides out with a tile of native wildflower seeds, and an app guides you to sow it and watch the campus bloom.
 
@@ -56,4 +56,4 @@ Distilled from the SEEDS project's mistake log, session log and decision log. To
 MIT. Use them, adapt them, and send improvements back.
 
 ## The team
-<p align="center"><img src="assets/team.jpg" width="640" alt="The SEEDS team at the final review, holding the seed tile, the scale figure and the printed scale model"><br><sub>The SEEDS team at the Design for Nature final review, with the printed seed tile, scale figure and 1:7.5 model.</sub></p>
+<p align="center"><img src="assets/team.jpg" width="640" alt="The SEEDS team at the final review, holding the seed tile, the scale figure and the printed scale model"><br><sub>Team CXP (Cassius, Xiaofan and Penny) at the Design for Nature final review, UC Berkeley MDes, with the printed seed tile, scale figure and 1:7.5 model.</sub></p>
