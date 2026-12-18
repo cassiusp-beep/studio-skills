@@ -1,6 +1,6 @@
 # studio-skills
 
-<p align="center"><img src="assets/approach_tap_collect.gif" width="744" alt="Three looping views of SEEDS side by side: the icon wave that draws you in, a phone tapping the centre hex, and cell 39's drawer sliding out with a seed tile"><br><sub><b>Approach</b> · <b>Tap</b> · <b>Collect</b></sub></p>
+<p align="center"><img src="assets/approach_tap_collect_3up.gif" width="744" alt="Three looping views of SEEDS side by side: the icon wave that draws you in, a phone tapping the centre hex, and cell 39's drawer sliding out with a seed tile"><br><sub><b>Approach</b> · <b>Tap</b> · <b>Collect</b></sub></p>
 
 Claude Code skills learned while designing **SEEDS**, a high-fidelity design proposal from the *Design for Nature* studio at UC Berkeley (Dec 2026): a seed vending machine meant to speed up how we put nature first. You tap your phone on a mirrored hex dish, a cell slides out with a tile of native wildflower seeds, and an app guides you to sow it and watch the campus bloom.
 
