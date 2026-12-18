@@ -25,7 +25,8 @@ Never overwrite a version. Every output goes into a versioned name or folder, an
    - Third-party photos and secrets (API tokens) are never committed.
    - Before a commit, list untracked files over 20 MB.
    - Commit messages list what changed by area, with paths.
-6. **Logs are append-only.** Fix exact duplicates you made yourself. Never soften another entry.
+6. **Web images get a new name when replaced.** A README or hosted page image keeps showing the old version under the same URL (GitHub's image proxy and browsers cache it). Use `<name>_v2.gif`, never an overwrite.
+7. **Logs are append-only.** Fix exact duplicates you made yourself. Never soften another entry.
 
 ## Red flags
 - `cp` or `save` over a path that exists.
